@@ -49,6 +49,7 @@
 .block-body table.data{font-size:.9375rem}
 .tw{position:relative;overflow-x:auto;margin:1.5em 0}
 .fig{margin:0 0 40px;border:1px solid var(--ink);background:var(--paper);color:var(--paper-ink)}
+.block-body :is(p,ul,ol)+.fig{margin-top:24px}
 .fig-panel{padding:24px;overflow-x:auto}
 .fig-panel:focus-visible{outline-offset:-3px}
 .fig-wide{min-width:36rem}
